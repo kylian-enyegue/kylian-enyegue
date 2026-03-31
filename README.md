@@ -1,16 +1,54 @@
-## Hi there 👋
+# 👋 Salut, moi c’est [Ton Nom]
 
-<!--
-**kylian-enyegue/kylian-enyegue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Étudiant en [ton domaine]  
+💻 Passionné par : Data, Web, IA  
+🚀 Objectif : Alternance / Stage en [poste ciblé]
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 Projets principaux (Pinned)
+
+- 🚀 [Nom Projet 1](lien) — courte description
+- 📊 [Nom Projet 2](lien) — courte description
+- 🌐 [Nom Projet 3](lien) — courte description
+
+---
+
+## 📁 Tous mes projets importants
+
+### 💻 Développement Web
+- [Projet Web 1](lien) — React / Node.js
+- [Projet Web 2](lien) — HTML / CSS / JS
+
+### 📊 Data / IA
+- [Projet Data 1](lien) — Python / Pandas
+- [Projet IA](lien) — Machine Learning
+
+### 🛠️ Autres projets
+- [Projet 1](lien)
+- [Projet 2](lien)
+
+---
+
+## 🧠 Compétences
+
+- **Langages** : Python, JavaScript, SQL  
+- **Frameworks** : React, Node.js  
+- **Outils** : Git, Docker, Power BI  
+
+---
+
+## 📈 Stats GitHub
+
+![Stats](https://github-readme-stats.vercel.app/api?username=TON_USERNAME&show_icons=true)
+
+---
+
+## 📫 Me contacter
+
+- LinkedIn : [ton lien]
+- Email : [ton email]
+
+---
+
+⭐ N’hésite pas à explorer mes projets !
