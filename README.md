@@ -1,6 +1,6 @@
-# 👋 Salut, moi c’est [Ton Nom]
+
 🎓 Étudiant en [ton domaine]  
-💻 Passionné par : Data, Web, IA  
+💻 Passionné par : Cyber, Web, IA  
 🚀 Objectif : Alternance / Stage en [poste ciblé]
 ---
 ## 🔥 Projets principaux (Pinned)
