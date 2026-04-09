@@ -1,4 +1,4 @@
-Je suis étudiant ingénieur à l’ISEP, passionné par les mathématiques et l’informatique.
+Je suis étudiant ingénieur à l’ISEP, passionné par l’informatique.
 Je m’intéresse aux postes d’ingénieur logiciel, développeur backend et cybersécurité.
 Curieux et rigoureux, j’aime résoudre des problèmes et comprendre en profondeur les systèmes.
 Je développe des projets en programmation et en développement logiciel.
