@@ -1,24 +1,7 @@
+Je suis étudiant ingénieur à l’ISEP, passionné par les mathématiques et l’informatique.
+Je m’intéresse aux postes d’ingénieur logiciel, développeur backend et cybersécurité.
+Curieux et rigoureux, j’aime résoudre des problèmes et comprendre en profondeur les systèmes.
+Je développe des projets en programmation et en développement logiciel.
+Toujours motivé pour apprendre, progresser et relever de nouveaux défis.
+Ouvert aux opportunités pour contribuer à des projets techniques.
 
-🎓 Étudiant en [ton domaine]  
-💻 Passionné par : Cyber, Web, IA  
-🚀 Objectif : Alternance / Stage en [poste ciblé]
----
-## 🔥 Projets principaux (Pinned)
-- 🚀 [Nom Projet 1](lien) — courte description
-- 📊 [Nom Projet 2](lien) — courte description
-- 🌐 [Nom Projet 3](lien) — courte description
----
-## 📁 Tous mes projets importants
-
-### 💻 Développement Web
-- [Projet Web 1](lien) — React / Node.js
-- [Projet Web 2](lien) — HTML / CSS / JS
-
-### 📊 Data / IA
-- [Projet Data 1](lien) — Python / Pandas
-- [Projet IA](lien) — Machine Learning
-
-### 🛠️ Autres projets
-- [Projet 1](lien)
-- [Projet 2](lien)
-⭐ N’hésite pas à explorer mes projets !
